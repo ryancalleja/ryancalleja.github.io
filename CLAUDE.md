@@ -1,134 +1,148 @@
 # CLAUDE.md — Ryan Calleja Portfolio Website
 
-This file gives Claude Code full context on this project. Read it before making any changes.
+This file is the operational context for any Claude instance (Claude Code, Claude in chat) working on this project. **Read this file in full before making any changes.**
 
 ---
 
-## Project Overview
+## 1. Project Identity
 
-A personal portfolio / consultancy landing site for **Ryan Calleja**, an Engineering Leadership Consultant based in Malta. The goal is to establish a professional online presence, get indexed by Google and LLMs, and attract inbound consultancy enquiries.
+- **Site:** https://ryancalleja.com
+- **Purpose:** Consultancy site for Ryan Calleja, an Engineering Leadership consultant based in Malta.
+- **Primary outcome the site needs to drive:** A qualified inbound enquiry email from a Founder, CTO/VP Eng, People leader, or Engineering leader at a Seed–Series D company who has a real engineering team problem.
 
-**Target audience:** CTOs, VPs of Engineering, Founders at tech startups and scale-ups who need help with engineering team transformation, fractional EM coverage, or growth engineering.
+## 2. Target Buyer (locked)
 
----
+- **Company stage:** Seed → Series D (roughly up to ~150 engineers)
+- **Buyers:** Founders/CEOs, CTOs/VPs Eng, People/HR leaders, Engineering leaders
+- **Engagement shape:** Project-based, 3–6 months, defined scope and exit
 
-## Tech Stack
+## 3. Strategy Reference
 
-- **Single file:** `index.html` — pure HTML/CSS/JS, no framework, no build step
-- **Hosting:** GitHub Pages (`ryancalleja.github.io` repo)
-- **Custom domain:** `ryancalleja.com` (or equivalent — check DNS is live)
-- **Fonts:** DM Serif Display (headings) + DM Sans (body) via Google Fonts
-- **No dependencies** beyond Google Fonts CDN
+**The strategy doc lives at `em-consultancy-framework.md` in this same repo.** It defines:
+- The 6 questions every visitor asks
+- The 8 required sections and what each is *for*
+- The 8 anti-patterns to avoid
+- The tonal rules
+- The "would I hire me?" test
 
----
+**Any content generation must be defensible against that framework.** When in doubt, re-read the framework before generating.
 
-## Site Structure
+## 4. Tech Stack & Constraints
 
-The site is a **single HTML file** with two "pages" toggled via JavaScript:
-- `#home` section — Landing page
-- `#contact` section — Contact page
+- **Single-file approach:** Everything lives in `/docs/index.html`. No build step. No framework.
+- **Hosting:** GitHub Pages serving from `/docs` folder.
+- **DNS / CDN:** Cloudflare in front of GitHub Pages.
+- **Fonts:** DM Serif Display (headings) + DM Sans (body) via Google Fonts CDN.
+- **No dependencies** beyond Google Fonts.
+- **Browser storage:** Do not use localStorage / sessionStorage (not needed; site is static).
 
-Navigation between pages is handled by `showPage('home')` and `showPage('contact')` JS functions.
+**Do not** introduce React, Vue, Node, a bundler, or any build pipeline unless explicitly requested by Ryan. The simplicity is intentional and serves SEO / LLM indexing.
 
----
+## 5. Design System (do not deviate without permission)
 
-## Design System (do not change without good reason)
-
-| Token | Value |
-|---|---|
-| `--ink` | `#1a1814` (primary text) |
-| `--ink-mid` | `#4a4740` (body text) |
-| `--ink-soft` | `#8a8680` (captions, labels) |
-| `--paper` | `#f7f4ef` (page background) |
-| `--paper-warm` | `#efe9df` (section backgrounds) |
-| `--accent` | `#c45c2a` (burnt orange — primary accent) |
-| `--accent-light` | `#f0d4c2` (light orange fills) |
-| `--green` | `#2a6b4a` (availability badge) |
-| `--green-light` | `#d4ede0` (green fills) |
-
-**Typography:** DM Serif Display for all headings and display numbers. DM Sans 300/400/500 for body. Never use Inter, Roboto, or system fonts as primary.
-
-**Aesthetic:** Warm editorial — think consultancy meets craft magazine. Not corporate. Not startup-purple. Earthy, confident, human.
-
----
-
-## Ryan Calleja — Key Facts & Content
-
-### Contact
-- Email: callejaryan@gmail.com
-- Phone: +356 79 251 409
-- LinkedIn: https://mt.linkedin.com/in/ryncalleja
-- Location: Malta (CET) — remote-native
-
-### Career Summary
-- 14 years software engineering experience
-- 4+ years engineering leadership (since 2020)
-- BSc 1st Class Hons — Internet Applications Development
-- Career break 2017–18: volunteered supporting children in third-world countries
-
-### Key Roles
-| Role | Company | Period |
+| Token | Value | Use |
 |---|---|---|
-| Engineering Manager (B2B/B2B2C) | Airalo | May 2025 – Current |
-| Engineering Manager (Growth Tribe) | Hotjar | May 2023 – April 2025 |
-| Software Engineer (Growth Tribe) | Hotjar | May 2022 – May 2023 |
-| Senior Full Stack Engineer | Pixel.bet | Oct 2018 – April 2022 |
-| Senior Full Stack Engineer | Tipico | Aug 2015 – Jun 2017 |
-| Fullstack Developer | YoBetit | Jun 2013 – Jul 2015 |
-| Web/Mobile Developer | Betclic Expekt | May 2012 – Jun 2013 |
-| Junior Software Developer | iCube+ | Oct 2009 – Mar 2011 |
+| `--ink` | `#1a1814` | Primary text, dark backgrounds |
+| `--ink-mid` | `#4a4740` | Body text |
+| `--ink-soft` | `#8a8680` | Captions, labels, muted |
+| `--paper` | `#f7f4ef` | Page background |
+| `--paper-warm` | `#efe9df` | Alt section backgrounds |
+| `--accent` | `#c45c2a` | Burnt orange — primary accent |
+| `--accent-dark` | `#a8481e` | Hover states |
+| `--accent-light` | `#f0d4c2` | Light orange fills |
+| `--green` | `#2a6b4a` | Availability badge, success |
+| `--green-light` | `#d4ede0` | Green fills |
+| `--blue` | `#1a3f6f` | Blue accent text |
+| `--blue-light` | `#ddeeff` | Blue fills |
+| `--purple-light` | `#ede8ff` | Purple fills |
 
-### Proven Metrics (verified, use accurately)
-- **95%** sprint completion rate — Airalo, after transforming chaotic workflows (8-person squad)
-- **–20%** integration support tickets — Airalo, via scalable partner onboarding fixes
-- **+10.05%** paid conversion — Hotjar, in 3 months via cross-selling trial strategy
-- **Elite** DORA metrics — Hotjar, ~10 deployments/week sustained
-- **+46%** website performance score — Hotjar, hotjar.com (NextJS, LCP/CLS improvements)
-- **0** engineer attrition during 3-way company merger — Hotjar
+**Typography rule:** DM Serif Display for all headings + display numbers. DM Sans 300/400/500 for everything else. Never Inter, Roboto, or system fonts as primary.
 
-### Consultancy Pillars (4 services offered)
-1. **Team Transformation** — dysfunctional → high-performing, done at Airalo and Hotjar
-2. **Fractional Engineering Manager** — part-time EM/VP Eng coverage for startups
-3. **Growth Engineering Audit** — funnel, performance, conversion optimisation
-4. **B2B Integration Advisory** — partner ecosystems, public APIs, observability
+**Aesthetic:** Warm editorial. Consultancy meets craft magazine. Not corporate, not startup-purple, not tech-bro. Earthy, restrained, human.
 
-### Tech Stack Knowledge
-- Languages: JavaScript, TypeScript, Java, Python
-- Frameworks: React, NextJS, VueJS, Node.js, Spring/Hibernate, AngularJS
-- Databases: MySQL, MongoDB, PostgreSQL, Redis
-- Infra/Ops: DataDog, Sentry, Jenkins, Bamboo, GCP, RabbitMQ/Kafka
-- Tools: Mixpanel, Heap, LinearB, Atlassian, Git
+## 6. Hard Content Rules
 
----
+These rules exist because past iterations of the site repeatedly broke them. Treat them as non-negotiable.
 
-## Where We Left Off (conversation context)
+### 6.1 No company-specific naming
+- **Do not** name past employers in the public-facing copy unless explicitly directed.
+- **Do not** use internal product, project, team, or feature names from past roles (e.g. "Reseller Experience", "PackageAutoCorrector", "Growth Tribe").
+- **Do not** name colleagues, managers, or stakeholders by name in testimonials unless Ryan has confirmed permission.
+- **Use generic descriptors instead:** "a Series C SaaS", "a high-growth B2B platform", "a Product Manager at a B2B SaaS company".
 
-This site was built in a Claude.ai conversation in May 2025. The conversation covered:
+### 6.2 Metrics must come with context
+- Every metric needs: **the metric + the situation + the scale**.
+- Bad: "Achieved 95% sprint completion."
+- Good: "Sustained ~85% sprint green rate across 42 consecutive sprints on a top-tier B2B revenue stream."
 
-1. Resume analysis and consultancy positioning
-2. Stack recommendation (GitHub Pages + custom domain, single HTML file)
-3. Domain advice: `ryancalleja.com` on Namecheap recommended
-4. Full site build: landing page + contact page, mobile-first
+### 6.3 Outcomes over activities
+- Frame every case study as Situation → Action → Outcome.
+- Activities and process descriptions are a means to an outcome, never the headline.
 
-### What still needs doing (content refresh)
-- [ ] Add **LinkedIn recommendations** as a Testimonials section once exported
-- [ ] Add **Airalo performance review feedback** to enrich the Results section
-- [ ] Replace contact form with a real submission backend (suggested: Formspree or Netlify Forms — free tier)
-- [ ] Add a **Calendly booking link** to replace or supplement the contact form
-- [ ] Consider adding `robots.txt` and `sitemap.xml`
-- [ ] Add a blog/writing section for longer-term SEO and LLM indexing
+### 6.4 No soft adjective stacking
+- Forbidden in body copy: "passionate", "results-driven", "dynamic", "synergy", "rockstar", "guru", "ninja", "10x", "transformational" (as a self-description).
+- Replace adjectives with concrete behaviour or outcomes.
 
----
+### 6.5 Mobile-first
+- Test mentally at 375px width before committing any change.
+- All CTAs must be reachable without horizontal scrolling.
+- Forms stack to single column on mobile.
 
-## Instructions for Claude Code
+### 6.6 Accessibility floor
+- Every interactive element must be reachable by keyboard.
+- Colour contrast must meet WCAG AA on body text.
+- All images need alt text. All buttons need accessible labels.
 
-When updating this site:
+## 7. The 8 Required Sections (must remain present)
 
-1. **Preserve the single-file structure** — everything stays in `index.html`
-2. **Do not introduce a framework or build step** — this is intentionally simple
-3. **Do not change the design tokens** unless Ryan explicitly asks
-4. **All metrics must be accurate** — do not invent or round up numbers
-5. **Mobile-first** — test all changes at 375px width mentally before committing
-6. **When adding a Testimonials section**, place it between the Results section and the CTA band
-7. **Form backend:** if wiring up the contact form, use Formspree (`https://formspree.io`) — free, no server needed, just swap the form action attribute
-8. **Google Fonts** are loaded via CDN — do not self-host unless Ryan asks
+Aligned with the framework:
+1. Hero (outcome statement + primary CTA)
+2. Trust bar / signal strip (anchor stats)
+3. Services (3–5 offerings, each tied to a business problem)
+4. How I Work / Approach (named 3–4 phase process)
+5. Case Studies / Outcomes (2–4 SAO-structured)
+6. Testimonials / Social Proof
+7. About / Why Me (with a point of view)
+8. Contact (zero friction)
+
+If a content edit would remove or hollow out one of these sections, push back and confirm before proceeding.
+
+## 8. Source-of-Truth for Ryan's Experience
+
+**Raw experience and evidence lives in `EXPERIENCE.md`** (provided separately by Ryan).
+
+- Pull from EXPERIENCE.md when generating case studies, metrics, services, or about copy.
+- **Never invent metrics.** If a number is needed and not in EXPERIENCE.md, ask Ryan.
+- **Never approximate upward.** If EXPERIENCE.md says "~85%" do not write "90%".
+- Treat EXPERIENCE.md as private context — its raw company names and people stay in that file and never propagate to the public site (see rule 6.1).
+
+## 9. Where We Left Off
+
+- Initial site built May 2026 in a Claude.ai conversation.
+- Domain registered via Cloudflare Registrar; DNS pointing to GitHub Pages with proxied CDN.
+- HTTPS active via GitHub's Let's Encrypt cert.
+- First content iteration was too company-specific (Airalo / Hotjar named throughout).
+- Second iteration anonymised but still felt CV-shaped rather than buyer-shaped.
+- **Current state:** Strategy phase complete. Ryan is preparing `EXPERIENCE.md` with raw evidence. Next step is a full content regeneration grounded in the framework + EXPERIENCE.md.
+
+## 10. Instructions for Future Claude Edits
+
+When asked to update this site:
+
+1. **Read in this order:** `em-consultancy-framework.md` → this file → `EXPERIENCE.md`.
+2. **Confirm the buyer brief** is still the one in Section 2 before generating.
+3. **Apply the "would I hire me?" test** (framework section 8) before committing any new copy.
+4. **Preserve the single-file structure.** All HTML/CSS/JS in `/docs/index.html`.
+5. **Preserve the design system** (Section 5). Never introduce new colours or fonts without permission.
+6. **Anonymise all company-specific terms** before they reach `index.html` (rule 6.1).
+7. **Never invent metrics** (Section 8). Pull from `EXPERIENCE.md` only.
+8. **Push back if asked to do something that violates the framework** — Ryan would rather be told "this contradicts the framework, can we discuss?" than receive a non-compliant edit.
+
+## 11. Files in This Project
+
+- `/docs/index.html` — the live site
+- `/docs/CNAME` — GitHub Pages custom domain config (do not edit)
+- `CLAUDE.md` — this file (operational context)
+- `em-consultancy-framework.md` — strategy doc (the "why" behind every decision)
+- `EXPERIENCE.md` — Ryan's raw evidence bank (source for case studies, metrics, copy)
+
