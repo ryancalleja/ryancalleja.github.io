@@ -3,14 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Ryan Calleja — Engineering Leadership Consultant. Something is coming.">
+<meta name="description" content="Ryan Calleja — Engineering Leadership Consultant. Full-stack engineer turned EM. I help startups, scale-ups, and enterprise teams ship predictably, scale B2B platforms, and adopt AI tooling that actually works in production.">
+<meta name="keywords" content="engineering manager consultant, engineering leadership, team transformation, B2B SaaS, partner platform, API, DORA metrics, fractional engineering manager, Malta, AI engineering, startup CTO, contract engineering">
+<meta name="author" content="Ryan Calleja">
 <meta property="og:title" content="Ryan Calleja — Engineering Leadership Consultant">
-<meta property="og:description" content="Something is coming. Engineering leadership consulting by Ryan Calleja.">
+<meta property="og:description" content="14 years in software, 5 in engineering leadership. Startup, scale-up, and enterprise experience. Team transformation, partner platforms, and AI-enabled engineering.">
 <meta property="og:type" content="website">
-<title>Ryan Calleja — Coming Soon</title>
+<meta property="og:url" content="https://ryancalleja.com">
+<title>Ryan Calleja — Engineering Leadership Consultant</title>
+<link rel="canonical" href="https://ryancalleja.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Ryan Calleja",
+  "url": "https://ryancalleja.com",
+  "jobTitle": "Engineering Leadership Consultant",
+  "description": "Engineering Manager and consultant with 14 years full-stack engineering and 5 years in leadership. Specialising in team transformation, B2B partner platforms, AI-enabled engineering practices, and fractional engineering management for startups through enterprise.",
+  "address": { "@type": "PostalAddress", "addressCountry": "MT", "addressLocality": "Malta" },
+  "email": "callejaryan@gmail.com",
+  "telephone": "+35679251409",
+  "sameAs": ["https://mt.linkedin.com/in/ryncalleja"],
+  "knowsAbout": ["Engineering Management", "Partner Platforms", "B2B SaaS", "Team Transformation", "DORA Metrics", "API Design", "Growth Engineering", "AI Engineering Practices", "Fractional CTO", "Full-Stack Engineering"]
+}
+</script>
+
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -21,16 +42,20 @@
     --paper: #f7f4ef;
     --paper-warm: #efe9df;
     --accent: #c45c2a;
+    --accent-dark: #a8481e;
     --accent-light: #f0d4c2;
     --green: #2a6b4a;
     --green-light: #d4ede0;
+    --blue: #1a3f6f;
+    --blue-light: #ddeeff;
+    --purple-light: #ede8ff;
     --font-display: 'DM Serif Display', Georgia, serif;
     --font-body: 'DM Sans', system-ui, sans-serif;
+    --max: 1140px;
+    --nav-h: 64px;
   }
 
-  html, body {
-    height: 100%;
-  }
+  html { scroll-behavior: smooth; }
 
   body {
     font-family: var(--font-body);
@@ -38,140 +63,1804 @@
     color: var(--ink);
     line-height: 1.65;
     font-size: 16px;
+    overflow-x: hidden;
+  }
+
+  /* ─── NAV ─── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    height: var(--nav-h);
+    background: rgba(247,244,239,0.92);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(26,24,20,0.08);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    padding: 0 clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .nav-inner {
+    width: 100%;
+    max-width: var(--max);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: var(--ink);
+    text-decoration: none;
+    letter-spacing: -0.01em;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    align-items: center;
+  }
+
+  .nav-links a {
+    font-size: 0.875rem;
+    font-weight: 400;
+    color: var(--ink-mid);
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--ink); }
+
+  .nav-cta {
+    background: var(--ink) !important;
+    color: var(--paper) !important;
+    padding: 0.5rem 1.25rem !important;
+    border-radius: 2rem !important;
+    font-weight: 500 !important;
+    transition: background 0.2s !important;
+  }
+
+  .nav-cta:hover { background: var(--accent) !important; color: var(--paper) !important; }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+  .hamburger span {
+    display: block; width: 22px; height: 2px;
+    background: var(--ink); border-radius: 2px;
+    transition: all 0.25s;
+  }
+  .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .hamburger.open span:nth-child(2) { opacity: 0; }
+  .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: var(--nav-h); left: 0; right: 0;
+    background: var(--paper);
+    border-bottom: 1px solid rgba(26,24,20,0.08);
+    padding: 1.5rem clamp(1.25rem, 5vw, 3rem) 2rem;
+    z-index: 99;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-size: 1.05rem;
+    color: var(--ink-mid);
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.2s;
+  }
+  .mobile-menu a:hover { color: var(--accent); }
+  .mobile-menu .mob-cta {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper) !important;
+    padding: 0.75rem 1.5rem;
+    border-radius: 2rem;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 0.5rem;
+    width: fit-content;
+  }
+
+  section { display: none; }
+  section.active { display: block; }
+
+  /* ─── HERO ─── */
+  .hero {
+    min-height: 100vh;
+    padding-top: var(--nav-h);
     display: flex;
     flex-direction: column;
-    align-items: center;
     justify-content: center;
-    min-height: 100vh;
-    padding: 2rem;
-    text-align: center;
   }
 
-  .wordmark {
-    font-family: var(--font-display);
-    font-size: 1.1rem;
-    letter-spacing: 0.02em;
-    color: var(--ink);
-    margin-bottom: 3rem;
-    opacity: 0.6;
-  }
-
-  .badge {
-    display: inline-flex;
+  .hero-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: clamp(3rem, 8vw, 6rem) clamp(1.25rem, 5vw, 3rem) 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
     align-items: center;
-    gap: 0.4rem;
-    background: var(--accent-light);
-    color: var(--accent);
+  }
+
+  .hero-eyebrow {
     font-size: 0.75rem;
     font-weight: 500;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.12em;
     text-transform: uppercase;
-    padding: 0.3rem 0.75rem;
-    border-radius: 999px;
+    color: var(--accent);
+    margin-bottom: 1.25rem;
+  }
+
+  .hero-title {
+    font-family: var(--font-display);
+    font-size: clamp(2.25rem, 4.5vw, 3.5rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--ink);
     margin-bottom: 1.5rem;
   }
 
-  .badge::before {
-    content: '';
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    background: var(--accent);
-  }
-
-  h1 {
-    font-family: var(--font-display);
-    font-size: clamp(2.4rem, 7vw, 4.5rem);
-    line-height: 1.1;
-    color: var(--ink);
-    max-width: 16ch;
-    margin: 0 auto 1.5rem;
-  }
-
-  h1 em {
+  .hero-title em {
     font-style: italic;
     color: var(--accent);
   }
 
-  p {
-    font-size: 1.05rem;
-    font-weight: 300;
+  .hero-sub {
+    font-size: clamp(1rem, 1.4vw, 1.0625rem);
     color: var(--ink-mid);
-    max-width: 42ch;
-    margin: 0 auto 2.5rem;
+    font-weight: 300;
+    line-height: 1.75;
+    margin-bottom: 2.5rem;
+    max-width: 480px;
   }
 
-  .contact-link {
-    display: inline-flex;
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 0.4rem;
-    color: var(--accent);
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    padding: 0.875rem 2rem;
+    border-radius: 2rem;
+    font-size: 0.9375rem;
     font-weight: 500;
     text-decoration: none;
-    font-size: 0.95rem;
-    border-bottom: 1px solid var(--accent-light);
-    padding-bottom: 0.1rem;
-    transition: border-color 0.2s;
+    transition: background 0.2s, transform 0.15s;
+    cursor: pointer;
+    border: none;
+    display: inline-block;
+  }
+  .btn-primary:hover { background: var(--accent-dark); transform: translateY(-1px); }
+
+  .btn-ghost {
+    color: var(--ink);
+    padding: 0.875rem 1.5rem;
+    border-radius: 2rem;
+    font-size: 0.9375rem;
+    font-weight: 400;
+    text-decoration: none;
+    border: 1.5px solid rgba(26,24,20,0.2);
+    transition: border-color 0.2s, background 0.2s;
+    display: inline-block;
+    background: transparent;
+    cursor: pointer;
+  }
+  .btn-ghost:hover { border-color: var(--ink); }
+
+  .stats-strip {
+    display: flex;
+    gap: 0;
+    border: 1px solid rgba(26,24,20,0.1);
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #fff;
   }
 
-  .contact-link:hover {
-    border-color: var(--accent);
+  .stat {
+    flex: 1;
+    padding: 1.5rem 1.25rem;
+    text-align: center;
+    border-right: 1px solid rgba(26,24,20,0.08);
+  }
+  .stat:last-child { border-right: none; }
+
+  .stat-num {
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    color: var(--ink);
+    display: block;
+    line-height: 1;
+    margin-bottom: 0.35rem;
+  }
+  .stat-label {
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    line-height: 1.3;
   }
 
-  .divider {
-    width: 40px;
-    height: 2px;
-    background: var(--accent);
-    border-radius: 1px;
-    margin: 2.5rem auto;
-    opacity: 0.4;
+  .hero-right { position: relative; }
+
+  .card-stack {
+    position: relative;
+    padding: 2rem 0 2rem 1rem;
   }
 
-  .social {
+  .proof-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 1.5rem;
+    border: 1px solid rgba(26,24,20,0.08);
+    position: relative;
+  }
+
+  .proof-card + .proof-card { margin-top: 1rem; }
+
+  .proof-tag {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 2rem;
+    margin-bottom: 0.75rem;
+    display: inline-block;
+  }
+
+  .tag-orange { background: var(--accent-light); color: #8a3a15; }
+  .tag-green { background: var(--green-light); color: #1a4f30; }
+  .tag-blue { background: var(--blue-light); color: var(--blue); }
+  .tag-purple { background: var(--purple-light); color: #4a3a8a; }
+
+  .proof-metric {
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    color: var(--ink);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+
+  .proof-desc {
+    font-size: 0.8125rem;
+    color: var(--ink-mid);
+    line-height: 1.5;
+  }
+
+  .proof-co {
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    margin-top: 0.5rem;
+    letter-spacing: 0.03em;
+  }
+
+  /* ─── SECTIONS ─── */
+  .section-block {
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.625rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 1rem;
+    max-width: 720px;
+  }
+
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-intro {
+    font-size: 1rem;
+    color: var(--ink-mid);
+    font-weight: 300;
+    max-width: 620px;
+    margin-bottom: 3.5rem;
+    line-height: 1.75;
+  }
+
+  /* ─── SERVICES ─── */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .service-card {
+    background: #fff;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    border: 1px solid rgba(26,24,20,0.07);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+
+  .service-card:hover {
+    border-color: rgba(196,92,42,0.3);
+    transform: translateY(-2px);
+  }
+
+  .service-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 0.75rem;
+    margin-bottom: 1.25rem;
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 1.25rem;
+  }
+
+  .icon-orange { background: var(--accent-light); }
+  .icon-green { background: var(--green-light); }
+  .icon-blue { background: var(--blue-light); }
+  .icon-purple { background: var(--purple-light); }
+
+  .service-title {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    color: var(--ink);
+    margin-bottom: 0.6rem;
+  }
+
+  .service-body {
+    font-size: 0.875rem;
+    color: var(--ink-mid);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .service-outcome {
+    margin-top: 1.25rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(26,24,20,0.06);
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+  }
+
+  /* ─── HOW I WORK ─── */
+  .process-wrap {
+    background: var(--ink);
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .process-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .process-wrap .section-label { color: var(--accent-light); }
+  .process-wrap .section-title { color: var(--paper); max-width: 600px; }
+  .process-wrap .section-title em { color: var(--accent-light); }
+  .process-wrap .section-intro { color: rgba(247,244,239,0.65); }
+
+  .process-steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    margin-bottom: 3.5rem;
+    border: 1px solid rgba(247,244,239,0.1);
+    border-radius: 1.25rem;
+    overflow: hidden;
+  }
+
+  .process-step {
+    padding: 2.25rem 2rem;
+    border-right: 1px solid rgba(247,244,239,0.1);
+    position: relative;
+  }
+
+  .process-step:last-child { border-right: none; }
+
+  .step-num {
+    font-family: var(--font-display);
+    font-size: 3rem;
+    color: rgba(240,212,194,0.25);
+    line-height: 1;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .step-phase {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-light);
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+
+  .step-title {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    color: var(--paper);
+    margin-bottom: 0.85rem;
+    line-height: 1.2;
+  }
+
+  .step-body {
+    font-size: 0.875rem;
+    color: rgba(247,244,239,0.6);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  .process-honest {
+    background: rgba(247,244,239,0.05);
+    border: 1px solid rgba(247,244,239,0.1);
+    border-radius: 1rem;
+    padding: 1.75rem 2rem;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1.25rem;
+    align-items: start;
+  }
+
+  .honest-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 0.5rem;
+    background: rgba(240,212,194,0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .honest-title {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    color: var(--paper);
+    margin-bottom: 0.45rem;
+  }
+
+  .honest-body {
+    font-size: 0.875rem;
+    color: rgba(247,244,239,0.6);
+    line-height: 1.65;
+    font-weight: 300;
+  }
+
+  /* ─── CASE STUDIES ─── */
+  .case-wrap {
+    background: var(--paper-warm);
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .case-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .case-card {
+    background: var(--ink);
+    border-radius: 1.5rem;
+    overflow: hidden;
+    margin-bottom: 2rem;
+  }
+
+  .case-card:last-child { margin-bottom: 0; }
+
+  .case-card-inner {
+    padding: clamp(2rem, 5vw, 3.5rem);
+  }
+
+  .case-card .section-label { color: var(--accent-light); }
+  .case-card-title {
+    font-family: var(--font-display);
+    font-size: clamp(1.5rem, 3.5vw, 2.25rem);
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--paper);
+    margin-bottom: 0.75rem;
+  }
+  .case-card-title em { font-style: italic; color: var(--accent-light); }
+
+  .case-intro {
+    font-size: 1rem;
+    color: rgba(247,244,239,0.65);
+    font-weight: 300;
+    max-width: 740px;
+    margin-bottom: 2.5rem;
+    line-height: 1.8;
+  }
+
+  .case-metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .case-metric {
+    background: rgba(247,244,239,0.06);
+    border: 1px solid rgba(247,244,239,0.1);
+    border-radius: 1rem;
+    padding: 1.5rem;
+  }
+
+  .case-metric-num {
+    font-family: var(--font-display);
+    font-size: 2rem;
+    color: var(--accent-light);
+    line-height: 1;
+    margin-bottom: 0.45rem;
+  }
+
+  .case-metric-label {
+    font-size: 0.8125rem;
+    color: var(--paper);
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+  }
+
+  .case-metric-desc {
+    font-size: 0.725rem;
+    color: rgba(247,244,239,0.45);
+    line-height: 1.5;
+  }
+
+  .case-wins-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.25rem;
+  }
+
+  .case-win {
+    background: rgba(247,244,239,0.05);
+    border: 1px solid rgba(247,244,239,0.1);
+    border-radius: 1rem;
+    padding: 1.5rem;
+  }
+
+  .case-win-tag {
+    display: inline-block;
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.25rem 0.65rem;
+    border-radius: 2rem;
+    background: rgba(240,212,194,0.12);
+    color: var(--accent-light);
+    margin-bottom: 0.75rem;
+  }
+
+  .case-win-title {
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    color: var(--paper);
+    margin-bottom: 0.5rem;
+    line-height: 1.3;
+  }
+
+  .case-win-body {
+    font-size: 0.8125rem;
+    color: rgba(247,244,239,0.6);
+    line-height: 1.65;
+    font-weight: 300;
+  }
+
+  /* ─── TESTIMONIALS ─── */
+  .testimonials-wrap {
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .testimonials-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 1.5rem;
-    font-size: 0.85rem;
+    margin-top: 3rem;
+  }
+
+  .testimonial-card {
+    background: #fff;
+    border-radius: 1.25rem;
+    padding: 2rem;
+    border: 1px solid rgba(26,24,20,0.07);
+    display: flex;
+    flex-direction: column;
+  }
+
+  .tcard-quote-mark {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--accent);
+    line-height: 0.8;
+    margin-bottom: 1rem;
+    font-style: italic;
+  }
+
+  .tcard-text {
+    font-size: 0.9375rem;
+    color: var(--ink-mid);
+    line-height: 1.75;
+    font-weight: 300;
+    flex: 1;
+    margin-bottom: 1.5rem;
+    font-style: italic;
+  }
+
+  .tcard-attr {
+    border-top: 1px solid rgba(26,24,20,0.07);
+    padding-top: 1.25rem;
+    font-size: 0.8125rem;
     color: var(--ink-soft);
   }
 
-  .social a {
+  .tcard-attr strong {
+    display: block;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 0.15rem;
+  }
+
+  /* ─── RESULTS ─── */
+  .results-wrap {
+    background: var(--paper-warm);
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .results-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3.5rem;
+  }
+
+  .result-card {
+    border-radius: 1.25rem;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .result-card.warm { background: var(--accent-light); }
+  .result-card.light { background: var(--green-light); }
+  .result-card.blue { background: var(--blue-light); }
+  .result-card.purple { background: var(--purple-light); }
+
+  .result-company {
+    font-size: 0.65rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    opacity: 0.55;
+    margin-bottom: 1.5rem;
+  }
+
+  .result-big {
+    font-family: var(--font-display);
+    font-size: 2.75rem;
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .result-card.warm .result-big { color: var(--accent); }
+  .result-card.light .result-big { color: var(--green); }
+  .result-card.blue .result-big { color: var(--blue); }
+  .result-card.purple .result-big { color: #4a3a8a; }
+
+  .result-what {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+    color: var(--ink);
+  }
+
+  .result-context {
+    font-size: 0.8125rem;
+    color: var(--ink-mid);
+    line-height: 1.6;
+    font-weight: 300;
+  }
+
+  /* ─── ABOUT ─── */
+  .about-wrap {
+    padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem);
+  }
+
+  .about-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .about-left {
+    position: sticky;
+    top: calc(var(--nav-h) + 2rem);
+  }
+
+  .avatar-ring {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent-light), var(--paper-warm));
+    border: 3px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+  }
+
+  .about-name {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--ink);
+    margin-bottom: 0.25rem;
+  }
+
+  .about-role {
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    letter-spacing: 0.04em;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .about-link {
+    font-size: 0.8125rem;
+    color: var(--ink-mid);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.2s;
+  }
+  .about-link:hover { color: var(--accent); }
+  .about-link svg { flex-shrink: 0; }
+
+  .about-body p {
+    font-size: 1rem;
+    color: var(--ink-mid);
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+  }
+
+  .about-body p:last-child { margin-bottom: 0; }
+
+  .highlight-inline {
+    background: var(--accent-light);
+    color: var(--accent-dark);
+    padding: 0.1em 0.4em;
+    border-radius: 0.25em;
+    font-weight: 500;
+  }
+
+  .skills-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+  }
+
+  .chip {
+    background: var(--paper-warm);
+    border: 1px solid rgba(26,24,20,0.1);
+    padding: 0.35rem 0.85rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    color: var(--ink-mid);
+    font-weight: 400;
+  }
+
+  /* ─── CTA BAND ─── */
+  .cta-band {
+    background: var(--ink);
+    padding: clamp(4rem, 7vw, 6rem) clamp(1.25rem, 5vw, 3rem);
+    text-align: center;
+  }
+
+  .cta-band h2 {
+    font-family: var(--font-display);
+    font-size: clamp(1.75rem, 4vw, 2.875rem);
+    color: var(--paper);
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    line-height: 1.15;
+  }
+
+  .cta-band h2 em { color: var(--accent-light); font-style: italic; }
+
+  .cta-band p {
+    color: rgba(247,244,239,0.6);
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 2.5rem;
+    max-width: 540px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ─── CONTACT PAGE ─── */
+  .contact-hero {
+    padding-top: calc(var(--nav-h) + clamp(3rem, 7vw, 5rem));
+    padding-bottom: clamp(3rem, 6vw, 5rem);
+    padding-left: clamp(1.25rem, 5vw, 3rem);
+    padding-right: clamp(1.25rem, 5vw, 3rem);
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 5rem;
+    align-items: start;
+    padding: 0 clamp(1.25rem, 5vw, 3rem) clamp(4rem, 8vw, 7rem);
+    max-width: var(--max);
+    margin: 0 auto;
+  }
+
+  .contact-info h3 {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: var(--ink);
+    margin-bottom: 1.5rem;
+  }
+
+  .contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 1.25rem;
+  }
+
+  .contact-detail-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 0.5rem;
+    background: var(--accent-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .contact-detail-text p {
+    font-size: 0.8125rem;
+    color: var(--ink-soft);
+    margin-bottom: 0.15rem;
+  }
+
+  .contact-detail-text a,
+  .contact-detail-text span {
+    font-size: 0.9375rem;
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 400;
+  }
+
+  .contact-detail-text a:hover { color: var(--accent); }
+
+  .avail-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--green-light);
+    color: var(--green);
+    font-size: 0.8rem;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 2rem;
+    margin-top: 2rem;
+  }
+
+  .dot-pulse {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes pulse {
+    0%,100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  /* ─── FORM ─── */
+  .contact-form-wrap {
+    background: #fff;
+    border-radius: 1.5rem;
+    padding: clamp(1.75rem, 4vw, 2.5rem);
+    border: 1px solid rgba(26,24,20,0.07);
+  }
+
+  .form-title {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    color: var(--ink);
+    margin-bottom: 1.75rem;
+  }
+
+  .form-group { margin-bottom: 1.25rem; }
+
+  label {
+    display: block;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ink-mid);
+    margin-bottom: 0.45rem;
+    letter-spacing: 0.02em;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  select,
+  textarea {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1.5px solid rgba(26,24,20,0.12);
+    border-radius: 0.625rem;
+    font-family: var(--font-body);
+    font-size: 0.9375rem;
+    color: var(--ink);
+    background: var(--paper);
+    outline: none;
+    transition: border-color 0.2s;
+    -webkit-appearance: none;
+    appearance: none;
+  }
+
+  input:focus, select:focus, textarea:focus {
+    border-color: var(--accent);
+    background: #fff;
+  }
+
+  textarea { resize: vertical; min-height: 130px; line-height: 1.6; }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .submit-btn {
+    width: 100%;
+    background: var(--accent);
+    color: #fff;
+    border: none;
+    padding: 1rem;
+    border-radius: 2rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+  }
+
+  .submit-btn:hover { background: var(--accent-dark); transform: translateY(-1px); }
+  .submit-btn:active { transform: translateY(0); }
+
+  .form-note {
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+    text-align: center;
+    margin-top: 1rem;
+    line-height: 1.5;
+  }
+
+  .form-success {
+    display: none;
+    text-align: center;
+    padding: 3rem 1rem;
+  }
+
+  .form-success.show { display: block; }
+
+  .success-icon {
+    width: 64px; height: 64px;
+    background: var(--green-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.5rem;
+    font-size: 1.75rem;
+  }
+
+  .form-success h3 {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+  }
+
+  .form-success p {
+    font-size: 0.9375rem;
+    color: var(--ink-mid);
+    font-weight: 300;
+  }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--paper-warm);
+    border-top: 1px solid rgba(26,24,20,0.06);
+    padding: 2.5rem clamp(1.25rem, 5vw, 3rem);
+    text-align: center;
+  }
+
+  .footer-inner {
+    max-width: var(--max);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .footer-name {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--ink);
+  }
+
+  .footer-copy {
+    font-size: 0.75rem;
+    color: var(--ink-soft);
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .footer-links a {
+    font-size: 0.8125rem;
     color: var(--ink-soft);
     text-decoration: none;
     transition: color 0.2s;
   }
+  .footer-links a:hover { color: var(--accent); }
 
-  .social a:hover {
-    color: var(--ink);
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .process-steps {
+      grid-template-columns: 1fr;
+    }
+    .process-step {
+      border-right: none;
+      border-bottom: 1px solid rgba(247,244,239,0.1);
+    }
+    .process-step:last-child { border-bottom: none; }
+  }
+
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: 3rem;
+    }
+
+    .hero-right { order: -1; }
+
+    .stats-strip { flex-wrap: wrap; }
+    .stat { flex: 0 0 50%; border-bottom: 1px solid rgba(26,24,20,0.08); }
+    .stat:nth-child(2) { border-right: none; }
+
+    .about-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+    .about-left { position: static; }
+
+    .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .form-row { grid-template-columns: 1fr; }
+
+    .footer-inner { flex-direction: column; text-align: center; }
+    .footer-links { justify-content: center; }
+
+    .process-honest { grid-template-columns: 1fr; }
+    .honest-icon { display: none; }
   }
 
   @media (max-width: 480px) {
-    h1 { font-size: 2.2rem; }
+    .hero-actions { flex-direction: column; align-items: stretch; }
+    .btn-primary, .btn-ghost { text-align: center; }
+    .card-stack { padding-left: 0; }
+    .stat { flex: 0 0 100%; }
+    .stat:nth-child(2) { border-right: none; }
   }
+
+  /* ─── ANIMATIONS ─── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-up { animation: fadeUp 0.55s ease both; }
+  .fade-up-2 { animation: fadeUp 0.55s 0.1s ease both; }
+  .fade-up-3 { animation: fadeUp 0.55s 0.2s ease both; }
+  .fade-up-4 { animation: fadeUp 0.55s 0.3s ease both; }
 </style>
 </head>
 <body>
 
-  <div class="wordmark">Ryan Calleja</div>
-
-  <span class="badge">Coming Soon</span>
-
-  <h1>Something <em>good</em> is on its way.</h1>
-
-  <p>Engineering leadership consulting for tech teams that want to move faster, ship better, and scale without chaos.</p>
-
-  <a href="mailto:callejaryan@gmail.com" class="contact-link">
-    Get in touch early →
-  </a>
-
-  <div class="divider"></div>
-
-  <div class="social">
-    <a href="https://mt.linkedin.com/in/ryncalleja" target="_blank" rel="noopener">LinkedIn</a>
-    <span>·</span>
-    <span>Malta (CET) · Remote-native</span>
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-logo" href="#" onclick="showPage('home'); return false;">Ryan Calleja</a>
+    <ul class="nav-links">
+      <li><a href="#services" onclick="showPage('home'); scrollTo('services')">Services</a></li>
+      <li><a href="#how-i-work" onclick="showPage('home'); scrollTo('how-i-work')">How I Work</a></li>
+      <li><a href="#case-studies" onclick="showPage('home'); scrollTo('case-studies')">Case Studies</a></li>
+      <li><a href="#about" onclick="showPage('home'); scrollTo('about')">About</a></li>
+      <li><a class="nav-cta" href="#" onclick="showPage('contact'); return false;">Work with me</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open navigation menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
   </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+  <a href="#" onclick="showPage('home'); toggleMenu()">Home</a>
+  <a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('services').scrollIntoView({behavior:'smooth'}),50); toggleMenu()">Services</a>
+  <a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('how-i-work').scrollIntoView({behavior:'smooth'}),50); toggleMenu()">How I Work</a>
+  <a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('case-studies').scrollIntoView({behavior:'smooth'}),50); toggleMenu()">Case Studies</a>
+  <a href="#" onclick="showPage('home'); setTimeout(()=>document.getElementById('about').scrollIntoView({behavior:'smooth'}),50); toggleMenu()">About</a>
+  <a class="mob-cta" href="#" onclick="showPage('contact'); toggleMenu(); return false;">Work with me →</a>
+</div>
+
+<!-- ════════════ HOME PAGE ════════════ -->
+<section id="home" class="active">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-left">
+        <p class="hero-eyebrow fade-up">Engineering Leadership Consultant · Malta (Remote)</p>
+        <h1 class="hero-title fade-up-2">I fix the system <em>around</em> your engineering team.</h1>
+        <p class="hero-sub fade-up-3">14 years as a practising full-stack engineer. 5 in engineering leadership. I've worked across early-stage startups, high-growth scale-ups, and enterprise-scale corporate products — building partner platforms, transforming underperforming teams, and implementing AI tooling that ships real value. Available for contracts, consultancy engagements, and fractional leadership roles.</p>
+        <div class="hero-actions fade-up-4">
+          <a class="btn-primary" href="#" onclick="showPage('contact'); return false;">Let's talk →</a>
+          <a class="btn-ghost" href="#" onclick="showPage('home'); scrollTo('case-studies'); return false;">See the proof</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card-stack">
+          <div class="proof-card fade-up-2">
+            <span class="proof-tag tag-orange">Revenue-Critical Delivery</span>
+            <div class="proof-metric">42 sprints</div>
+            <p class="proof-desc">Continuous delivery on a top-tier B2B revenue stream — partner API used by businesses across 100+ countries.</p>
+            <p class="proof-co">Series D SaaS · Partner Platform Engineering</p>
+          </div>
+          <div class="proof-card fade-up-3">
+            <span class="proof-tag tag-blue">Team Transformation</span>
+            <div class="proof-metric">−63%</div>
+            <p class="proof-desc">Cycle time reduction after rebuilding an underperforming squad. Elite DORA metrics achieved. Zero engineer attrition through a 3-way merger.</p>
+            <p class="proof-co">Remote-first SaaS · Cross-sell engineering</p>
+          </div>
+          <div class="proof-card fade-up-4">
+            <span class="proof-tag tag-green">Growth & AI</span>
+            <div class="proof-metric">+10%</div>
+            <p class="proof-desc">Paid conversion lift in 3 months. AI-backed support triage reduced the highest-volume ticket category to under 20 per week.</p>
+            <p class="proof-co">High-growth SaaS · Growth & AI tooling</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="max-width: var(--max); margin: 3rem auto 0; padding: 0 clamp(1.25rem,5vw,3rem);">
+      <div class="stats-strip">
+        <div class="stat">
+          <span class="stat-num">14yr</span>
+          <span class="stat-label">Full-Stack Engineering</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">5yr</span>
+          <span class="stat-label">Engineering Leadership</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">~85%</span>
+          <span class="stat-label">Sprint Green Rate · 42 Sprints</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">Elite</span>
+          <span class="stat-label">DORA Metrics Achieved</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <div id="services" style="background: var(--paper-warm);">
+    <div class="section-block">
+      <p class="section-label">What I offer</p>
+      <h2 class="section-title">Practical work that <em>ships results.</em></h2>
+      <p class="section-intro">Available for contracts, consultancy projects, and fractional leadership — with startups, scale-ups, and corporate engineering organisations. No slide decks without follow-through. Every engagement ends with measurable change.</p>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon icon-orange">🔥</div>
+          <h3 class="service-title">Team Operating Model Rebuild</h3>
+          <p class="service-body">Your team is technically capable but not delivering predictably. I diagnose root causes — workflow, ownership, cadence, psychological safety — and rebuild from the inside. Done at both startup speed and inside large corporate engineering organisations.</p>
+          <p class="service-outcome">→ Predictable delivery, healthier culture, measurable velocity improvement</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon icon-blue">🔗</div>
+          <h3 class="service-title">Partner Platform & B2B API</h3>
+          <p class="service-body">Building, scaling, or stabilising a partner ecosystem? I've owned a top-revenue Partner API end-to-end — performance, reliability, SDKs, sandbox environments, developer documentation, and support reduction. Including enterprise-facing integrations with global business partners.</p>
+          <p class="service-outcome">→ Higher uptime, faster partner integrations, fewer support tickets</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon icon-purple">🧭</div>
+          <h3 class="service-title">Fractional Engineering Manager</h3>
+          <p class="service-body">Not ready for a full-time EM or VP Eng? I embed part-time or on a contract basis — running engineering process, driving sprint health, growing your people, and setting you up for the next stage. Suited to early-stage startups building from scratch and scale-ups in transition.</p>
+          <p class="service-outcome">→ Leadership coverage, hiring support, roadmap delivery</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon icon-green">📈</div>
+          <h3 class="service-title">Growth Engineering Audit</h3>
+          <p class="service-body">I review your conversion funnel, web performance, and experiment strategy — from a CTO's technical perspective and a growth engineer's eye for leverage. Track record includes 10%+ paid conversion lifts and 46% web performance improvements on high-traffic platforms.</p>
+          <p class="service-outcome">→ Prioritised roadmap, quick wins identified, strategic bets defined</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon icon-purple">⚡</div>
+          <h3 class="service-title">AI-Enabled Engineering Practices</h3>
+          <p class="service-body">Your team is hearing a lot about AI tooling. I help engineering teams implement it in ways that actually improve delivery — automated support triage, agentic workflows, LLM-backed backlog analysis — without the hallucinations, context bloat, or token-maxing that kills adoption. I've built these in production; I know what holds up.</p>
+          <p class="service-outcome">→ Faster delivery, reduced manual toil, AI adoption that actually lasts</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW I WORK -->
+  <div id="how-i-work" class="process-wrap">
+    <div class="process-inner">
+      <p class="section-label">The process</p>
+      <h2 class="section-title">A defined scope. <em>A clean exit.</em></h2>
+      <p class="section-intro" style="color: rgba(247,244,239,0.65); margin-bottom: 3rem;">Every engagement has a beginning, a middle, and an end. I don't create dependencies on myself. I build systems that run without me — and leave before they need to.</p>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <span class="step-num">01</span>
+          <span class="step-phase">Weeks 1–2</span>
+          <h3 class="step-title">Diagnose</h3>
+          <p class="step-body">Embedded discovery — sprint reviews, 1:1s with every IC, delivery data, CS ticket patterns, stakeholder conversations. I tell you what I actually find, including the parts leadership hasn't wanted to say out loud. No polished report with a bow on top; just a clear diagnosis and a prioritised plan.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">02</span>
+          <span class="step-phase">Weeks 3–12+</span>
+          <h3 class="step-title">Stabilise &amp; Ship</h3>
+          <p class="step-body">Operating model rebuilt — clear ownership, refined cadences, noise removed. AI tooling implemented where it adds real value, skipped where it doesn't. I work alongside your leads rather than replacing them, so the improvement sticks long after the engagement ends.</p>
+        </div>
+        <div class="process-step">
+          <span class="step-num">03</span>
+          <span class="step-phase">Defined end</span>
+          <h3 class="step-title">Hand Off</h3>
+          <p class="step-body">The engagement ends with a functioning system and capable leads, not a dependency on me. I document what we built, run handover sessions with your team, and define the exit criteria upfront — so the finish line is never a surprise. Engagements typically run 3–6 months.</p>
+        </div>
+      </div>
+
+      <div class="process-honest">
+        <div class="honest-icon" aria-hidden="true">✦</div>
+        <div>
+          <p class="honest-title">Not the right fit for everyone — and that's intentional</p>
+          <p class="honest-body">I work best with companies that have 3–60 engineers, a CTO or VP Eng who wants to improve (not outsource the problem), and a real mandate to change. I don't do strategy-only engagements, I don't work with leadership teams that aren't bought in, and I don't take on more than two engagements simultaneously. If we're not a fit I'll tell you early and point you somewhere that is.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CASE STUDIES -->
+  <div id="case-studies" class="case-wrap">
+    <div class="case-inner">
+      <p class="section-label">Outcomes from real engagements</p>
+      <h2 class="section-title" style="color: var(--ink); margin-bottom: 0.75rem;">The work. <em>The numbers.</em></h2>
+      <p class="section-intro" style="margin-bottom: 3rem;">Two distinct situations. One consistent pattern: come in, diagnose the real problem, rebuild what's broken, ship measurable outcomes, leave a system that runs.</p>
+
+      <!-- Case Study A: Partner Platform -->
+      <div class="case-card">
+        <div class="case-card-inner">
+          <p class="section-label">B2B Partner Platform · Series D SaaS</p>
+          <h3 class="case-card-title">Revenue-critical API. Enterprise partners. <em>42 sprints, zero delivery failures.</em></h3>
+          <p class="case-intro">As Engineering Manager for the partner-platform squad at a globally distributed B2B SaaS company, I led engineering for two of the division's largest revenue contributors: a public Partner API used by businesses across international markets, and a voucher/commission infrastructure serving enterprise-tier partners. Across 42 consecutive sprints, the team shipped continuously — rebuilding stability, eliminating support friction at source, and unlocking new commercial models including commission infrastructure and Merchant of Record billing for a strategic enterprise integration.</p>
+
+          <div class="case-metrics-grid">
+            <div class="case-metric">
+              <div class="case-metric-num">94.4%</div>
+              <div class="case-metric-label">DB performance improvement</div>
+              <div class="case-metric-desc">Post-migration projection on core query performance. Delivered in 14 min vs 30 min planned window.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">&lt;600ms</div>
+              <div class="case-metric-label">GET Packages response time</div>
+              <div class="case-metric-desc">Achieved on the highest-traffic Partner API endpoint after caching and query optimisation.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">10–15h</div>
+              <div class="case-metric-label">Finance time saved monthly</div>
+              <div class="case-metric-desc">Credit note automation eliminated manual matching across the Finance team each month.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">28%</div>
+              <div class="case-metric-label">Support tickets addressed at source</div>
+              <div class="case-metric-desc">The largest ticket category — eliminated via a self-healing API auto-correction layer.</div>
+            </div>
+          </div>
+
+          <div class="case-wins-grid">
+            <div class="case-win">
+              <span class="case-win-tag">Revenue Critical</span>
+              <h4 class="case-win-title">42 sprints of continuous delivery on a top revenue stream</h4>
+              <p class="case-win-body">Kept the company's largest B2B revenue stream live and continuously improving across every sprint. Every critical API endpoint maintained with zero delivery-attributed outages.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Support Reduction</span>
+              <h4 class="case-win-title">Self-healing API layer — integration failures resolved at source</h4>
+              <p class="case-win-body">Designed and shipped an auto-correction layer that intercepts deprecated identifiers in inbound API calls and auto-matches to valid equivalents. Directly addressed 28% of support volume. Zero issues since launch.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">New Revenue Model</span>
+              <h4 class="case-win-title">Partner commission infrastructure — built end-to-end</h4>
+              <p class="case-win-body">Led architecture and delivery of a new revenue-sharing model: automatic commission payouts as platform credits. Shipped across database, internal tooling, partner UI, refund logic, and partner email — live within 6 sprints.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Enterprise Integration</span>
+              <h4 class="case-win-title">Merchant of Record infrastructure — strategic enterprise unlock</h4>
+              <p class="case-win-body">Led discovery, planning, and delivery of a full sandbox environment plus MoR billing infrastructure — enabling the company to act as merchant on behalf of a major enterprise partner.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Developer Experience</span>
+              <h4 class="case-win-title">Public developer platform + multi-language SDKs</h4>
+              <p class="case-win-body">Replaced legacy internal docs with a structured, partner-facing developer hub. Shipped officially supported Node.js and Python SDKs — radically reducing partner time-to-first-call.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Team Building</span>
+              <h4 class="case-win-title">New squad stood up — production-ready by sprint one</h4>
+              <p class="case-win-body">Restructured the squad with a new mission, composition, and cadence. Hit 2 of 3 sprint goals on the first sprint. By sprint 9: 62/62 story points delivered — a perfect sprint.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study B: Team Transformation -->
+      <div class="case-card">
+        <div class="case-card-inner">
+          <p class="section-label">Team Transformation · Remote-First SaaS</p>
+          <h3 class="case-card-title">Underperforming squad. 3-way merger. <em>Zero attrition. Elite DORA.</em></h3>
+          <p class="case-intro">Inherited an underperforming cross-sell engineering squad at a remote-first product-analytics SaaS company in the middle of a complex 3-way corporate merger. The brief: stabilise delivery, rebuild team morale, and ship a growth strategy — while the organisation restructured around us. The result: Elite DORA metrics, a significant paid conversion lift, and no engineer attrition through one of the most disruptive M&amp;A periods the company had experienced.</p>
+
+          <div class="case-metrics-grid">
+            <div class="case-metric">
+              <div class="case-metric-num">−63%</div>
+              <div class="case-metric-label">Cycle time reduction</div>
+              <div class="case-metric-desc">133 hours average → 49 hours. Achieved by removing blockers and clarifying ownership across the squad.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">+151%</div>
+              <div class="case-metric-label">Deployment frequency</div>
+              <div class="case-metric-desc">14.4 → 36.17 deployments per month. Elite DORA benchmark: 10.4/week vs 9/week target.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">+10.05%</div>
+              <div class="case-metric-label">Paid conversion lift</div>
+              <div class="case-metric-desc">In 3 months via data-driven cross-sell trials. ~2,400 customers upgraded from trial to paid.</div>
+            </div>
+            <div class="case-metric">
+              <div class="case-metric-num">0</div>
+              <div class="case-metric-label">Engineer attrition</div>
+              <div class="case-metric-desc">Through the full 3-way merger period. Retained and developed the team while the organisation changed around them.</div>
+            </div>
+          </div>
+
+          <div class="case-wins-grid">
+            <div class="case-win">
+              <span class="case-win-tag">Delivery Turnaround</span>
+              <h4 class="case-win-title">Elite DORA metrics — sustained, not spiked</h4>
+              <p class="case-win-body">Rebuilt sprint cadence, ownership model, and deployment discipline. Achieved and held Elite DORA performance across the full review period — not a one-sprint peak but a sustained team operating level.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Growth Engineering</span>
+              <h4 class="case-win-title">+10% paid conversion in 3 months via cross-sell experiments</h4>
+              <p class="case-win-body">Led a data-driven cross-sell trials strategy — A/B testing across pricing and upgrade flows, expanding the total addressable market for paid plans. ~2,400 customers converted from trial to paid in the period.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Web Performance</span>
+              <h4 class="case-win-title">+46% performance score on a high-traffic NextJS marketing site</h4>
+              <p class="case-win-body">SSR implementation, lazy loading, Core Web Vitals (LCP, CLS) optimisation. Directly supported inbound product acquisition from organic and paid channels.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">People Leadership</span>
+              <h4 class="case-win-title">Zero attrition through a complex 3-way corporate merger</h4>
+              <p class="case-win-body">Maintained team stability, growth conversations, and hiring continuity through an extended period of organisational uncertainty. Every engineer who started the period was still there at the end.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="testimonials-wrap">
+    <div class="testimonials-inner">
+      <p class="section-label">What others say</p>
+      <h2 class="section-title">From the people <em>in the room.</em></h2>
+      <p class="section-intro">From directors, peers, and engineers who worked alongside the actual work — not the pitch.</p>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">In just six months, the team experienced a complete turnaround in structure, workflow, attention to detail, and customer focus. It feels like an entirely new environment, improved in every way expected of an engineering manager. This has been an exceptionally strong start.</p>
+          <div class="tcard-attr">
+            <strong>Director of Engineering</strong>
+            B2B SaaS scale-up · Year-end performance review
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">Ryan took on a challenge — support cases at an unsustainable level, many without clear ownership or process. Despite being relatively new, he quickly implemented a scalable, highly automated process using Jira while ensuring the Support team was fully onboarded. As a result, support cases dropped significantly and now consistently remain below 20 per week.</p>
+          <div class="tcard-attr">
+            <strong>Product Manager, Partner Experience</strong>
+            B2B SaaS · Peer review
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">Ryan strikes that rare balance between being deeply technical and genuinely people-focused, which allowed him to earn respect both as a strategic leader and hands-on contributor. He understood that different people thrive under different approaches and tailored his leadership accordingly. Under his mentorship, I was able to grow significantly and eventually advance to a senior position.</p>
+          <div class="tcard-attr">
+            <strong>Senior Software Engineer</strong>
+            High-growth SaaS · LinkedIn recommendation
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS -->
+  <div class="results-wrap">
+    <div class="results-inner">
+      <p class="section-label">Proven results</p>
+      <h2 class="section-title">The numbers behind the work.</h2>
+      <p class="section-intro">Every metric is from a real situation, with a real team, under real constraints. No rounded estimates. No vanity stats.</p>
+
+      <div class="results-grid">
+        <div class="result-card warm">
+          <p class="result-company">B2B SaaS · Partner API</p>
+          <div class="result-big">42</div>
+          <p class="result-what">Sprints of continuous delivery on a top-tier B2B revenue stream</p>
+          <p class="result-context">Zero delivery-attributed outages. Every critical API endpoint maintained, monitored, and improved across the full tenure.</p>
+        </div>
+        <div class="result-card blue">
+          <p class="result-company">B2B SaaS · DB Migration</p>
+          <div class="result-big">94.4%</div>
+          <p class="result-what">Performance improvement on core queries post-migration</p>
+          <p class="result-context">Resolved a critical bottleneck via architecture decision record. Migration completed in 14 minutes vs a 30-minute estimate.</p>
+        </div>
+        <div class="result-card light">
+          <p class="result-company">Remote-First SaaS · DORA</p>
+          <div class="result-big">−63%</div>
+          <p class="result-what">Cycle time reduction after operating model rebuild</p>
+          <p class="result-context">133 hours average → 49. Deployment frequency simultaneously increased by 151%. Elite DORA benchmark achieved and sustained.</p>
+        </div>
+        <div class="result-card purple">
+          <p class="result-company">B2B SaaS · Billing Automation</p>
+          <div class="result-big">10–15h</div>
+          <p class="result-what">Finance team time saved every month</p>
+          <p class="result-context">Eliminated manual negative-balance matching. Resolved a long-standing billing reconciliation gap flagged by leadership.</p>
+        </div>
+        <div class="result-card warm">
+          <p class="result-company">High-Growth SaaS · Growth</p>
+          <div class="result-big">+10%</div>
+          <p class="result-what">Paid customer conversion lift in 3 months</p>
+          <p class="result-context">Led data-driven cross-sell trials strategy. ~2,400 customers converted from trial to paid across the period.</p>
+        </div>
+        <div class="result-card light">
+          <p class="result-company">B2B SaaS · Support Reduction</p>
+          <div class="result-big">28%</div>
+          <p class="result-what">Of support ticket volume — addressed permanently at source</p>
+          <p class="result-context">Built a self-healing API layer intercepting failed calls due to deprecated IDs. The largest single source of support tickets, eliminated.</p>
+        </div>
+        <div class="result-card blue">
+          <p class="result-company">High-Growth SaaS · Web Performance</p>
+          <div class="result-big">+46%</div>
+          <p class="result-what">Performance score uplift on a high-traffic marketing site</p>
+          <p class="result-context">SSR, lazy loading, and Core Web Vitals (LCP, CLS) optimisation on a NextJS marketing site driving inbound product expansion.</p>
+        </div>
+        <div class="result-card purple">
+          <p class="result-company">High-Growth SaaS · M&amp;A Period</p>
+          <div class="result-big">0</div>
+          <p class="result-what">Engineer attrition during a complex 3-way merger</p>
+          <p class="result-context">Maintained team stability, growth journeys, and hiring continuity through an extended period of organisational uncertainty.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <div id="about" class="about-wrap">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="avatar-ring" aria-label="Ryan Calleja initials">RC</div>
+        <p class="about-name">Ryan Calleja</p>
+        <p class="about-role">Engineering Leader · Malta (CET) · Remote-native</p>
+        <div class="about-links">
+          <a class="about-link" href="mailto:callejaryan@gmail.com">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+            callejaryan@gmail.com
+          </a>
+          <a class="about-link" href="https://mt.linkedin.com/in/ryncalleja" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn Profile
+          </a>
+          <a class="about-link" href="tel:+35679251409">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            +356 79 251 409
+          </a>
+        </div>
+      </div>
+
+      <div class="about-body">
+        <p class="section-label">About me</p>
+        <h2 class="section-title" style="margin-bottom:1.5rem;">Engineer first. <em>Leader by design.</em></h2>
+        <p>I started writing code in 2009 — building real products from day one across iGaming, fintech, sports-betting platforms, and B2B SaaS. That's 14 years of production deployments, architectural decisions, and inherited codebases. I know what your engineers are dealing with because I've been there. When I sit in a sprint review, I understand what the team is actually saying.</p>
+        <p>My leadership career started in 2020 and has taken me across the full spectrum: early-stage startups with no process, high-growth scale-ups managing 3-way M&amp;A, and corporate-scale engineering organisations with enterprise compliance requirements and global partner dependencies. I've built partner-facing B2B APIs serving businesses across international markets, shipped billing and commercial infrastructure, and rebuilt dysfunctional teams into squads that hold Elite DORA metrics without being managed to it. That breadth matters — the problems look different at each stage.</p>
+        <p>I've been building AI tooling into engineering workflows since before it became a talking point. Support triage agents, LLM-backed backlog analysers, automated categorisation systems — built in production, not in demos. I have a strong point of view on what AI adoption in engineering actually looks like beyond the hype: it starts with eliminating specific, measurable toil before it touches anything creative.</p>
+        <p>I'm Malta-based, fully remote-native (5+ years), and fluent in the rhythms of async distributed teams. In 2017–18 I took a deliberate career break to volunteer with children in under-resourced communities. That experience still shapes how I lead: with patience, directness, and a belief that people do their best work when the system around them makes space for it.</p>
+
+        <div class="skills-chips">
+          <span class="chip">Engineering Management</span>
+          <span class="chip">Partner Platforms / B2B APIs</span>
+          <span class="chip">Full-Stack Engineering</span>
+          <span class="chip">Team Health &amp; Culture</span>
+          <span class="chip">AI Engineering Practices</span>
+          <span class="chip">DORA Metrics</span>
+          <span class="chip">Scrum / Agile</span>
+          <span class="chip">OKRs</span>
+          <span class="chip">Hiring &amp; Mentorship</span>
+          <span class="chip">React / NextJS / Node.js</span>
+          <span class="chip">Java / Spring / Python</span>
+          <span class="chip">DataDog / Observability</span>
+          <span class="chip">Growth Engineering</span>
+          <span class="chip">Architecture &amp; ADRs</span>
+          <span class="chip">Remote-first</span>
+          <span class="chip">Startup to Enterprise</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CTA BAND -->
+  <div class="cta-band">
+    <h2>Your team has the talent.<br>Let's unlock <em>the delivery.</em></h2>
+    <p>Whether you need a diagnostic, a fractional EM, a partner platform overhaul, an AI tooling implementation, or a full team transformation — let's start with a conversation. No obligation.</p>
+    <a class="btn-primary" href="#" onclick="showPage('contact'); return false;" style="font-size:1rem; padding: 1rem 2.5rem;">Book a free call →</a>
+  </div>
+
+</section>
+
+<!-- ════════════ CONTACT PAGE ════════════ -->
+<section id="contact">
+  <div class="contact-hero">
+    <p class="section-label fade-up">Get in touch</p>
+    <h1 class="section-title fade-up-2" style="max-width:none;">Let's talk about <em>your team.</em></h1>
+    <p class="section-intro fade-up-3">Tell me what's going on — I'll be honest about whether and how I can help. Initial conversation is always free, no obligation.</p>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>Direct channels</h3>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c45c2a" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <p>Email</p>
+          <a href="mailto:callejaryan@gmail.com">callejaryan@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c45c2a" stroke-width="1.5" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <p>Phone / WhatsApp</p>
+          <a href="tel:+35679251409">+356 79 251 409</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c45c2a" stroke-width="1.5" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <p>LinkedIn</p>
+          <a href="https://mt.linkedin.com/in/ryncalleja" target="_blank" rel="noopener">mt.linkedin.com/in/ryncalleja</a>
+        </div>
+      </div>
+
+      <div class="contact-detail">
+        <div class="contact-detail-icon">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c45c2a" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <div class="contact-detail-text">
+          <p>Timezone</p>
+          <span>CET (Malta) — flexible for EST/PST</span>
+        </div>
+      </div>
+
+      <div class="avail-badge">
+        <div class="dot-pulse" aria-hidden="true"></div>
+        Available for new engagements
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <h3 class="form-title">Send a message</h3>
+
+      <div id="formSuccess" class="form-success" role="alert" aria-live="polite">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <h3>Message sent!</h3>
+        <p>Thanks for reaching out. I'll get back to you within 1–2 business days.</p>
+      </div>
+
+      <form id="contactForm" onsubmit="handleSubmit(event)" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" name="fname" placeholder="Jane" required autocomplete="given-name">
+          </div>
+          <div class="form-group">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" name="lname" placeholder="Smith" required autocomplete="family-name">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Work email</label>
+          <input type="email" id="email" name="email" placeholder="jane@company.com" required autocomplete="email">
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company</label>
+          <input type="text" id="company" name="company" placeholder="Acme Inc." autocomplete="organization">
+        </div>
+
+        <div class="form-group">
+          <label for="interest">What are you looking for?</label>
+          <select id="interest" name="interest">
+            <option value="">Select an area...</option>
+            <option>Team Operating Model Rebuild</option>
+            <option>Partner Platform / B2B API</option>
+            <option>Fractional Engineering Manager</option>
+            <option>Growth Engineering Audit</option>
+            <option>AI-Enabled Engineering Practices</option>
+            <option>Contract / Full-time Role</option>
+            <option>Something else</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Tell me about your situation</label>
+          <textarea id="message" name="message" placeholder="What's the challenge? What have you tried? What does success look like?"></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn">Send message →</button>
+        <p class="form-note">No spam. No CRM drip. Just a real reply from me, usually within 24–48 hours.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-name">Ryan Calleja</span>
+    <div class="footer-links">
+      <a href="#" onclick="showPage('home'); return false;">Home</a>
+      <a href="#" onclick="showPage('contact'); return false;">Contact</a>
+      <a href="https://mt.linkedin.com/in/ryncalleja" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <span class="footer-copy">© 2026 Ryan Calleja · Malta</span>
+  </div>
+</footer>
+
+<script>
+  function showPage(name) {
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.getElementById(name).classList.add('active');
+    window.scrollTo({top: 0, behavior: 'smooth'});
+    if (name === 'contact') {
+      document.getElementById('contactForm').style.display = '';
+      document.getElementById('formSuccess').classList.remove('show');
+    }
+    closeMobileMenu();
+  }
+
+  function scrollTo(id) {
+    setTimeout(() => {
+      const el = document.getElementById(id);
+      if (el) el.scrollIntoView({behavior: 'smooth'});
+    }, 50);
+    return false;
+  }
+
+  function toggleMenu() {
+    document.getElementById('hamburger').classList.toggle('open');
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  function closeMobileMenu() {
+    document.getElementById('hamburger').classList.remove('open');
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    document.getElementById('contactForm').style.display = 'none';
+    document.getElementById('formSuccess').classList.add('show');
+  }
+
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) closeMobileMenu();
+  });
+</script>
 
 </body>
 </html>
