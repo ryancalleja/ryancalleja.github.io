@@ -1,8 +1,9 @@
 # Ryan Calleja
 
 Engineering leadership consultant based in Malta, working remotely across
-European and US time zones. 14 years as a practising full-stack engineer,
-5 in engineering leadership.
+European and US time zones. 15 years as a practising full-stack engineer,
+6 in engineering leadership. Strongest current edge: making AI-assisted and
+agentic workflows the normal way a team delivers, rather than a pilot.
 
 ## What he does
 
@@ -13,7 +14,9 @@ cadence, architecture, or team health — rebuilds the system around the team,
 and hands it back working.
 
 Also does hands-on AI enablement: taking teams from talking about AI tooling
-to measurably delivering with it.
+to measurably delivering with it, and automating the manager layer — sprint
+reporting and metrics, support triage, first-responder agents — so leaders
+stop paying people to assemble status.
 
 ## Who it's for
 
@@ -47,8 +50,14 @@ engineering leadership.
   frequency 151% on a cross-sell squad at a remote-first product-analytics
   SaaS, reaching Elite DORA benchmarks and holding them.
 - Zero engineer attrition through a three-way corporate merger.
-- 42 consecutive sprints of continuous delivery on a top-tier B2B revenue
-  stream, at a ~85% sprint green rate.
+- Automated sprint-review preparation and scrum metrics: about an hour of
+  manual work down to roughly 30 seconds, with commitment-versus-carryover,
+  per-engineer load and roadmap-versus-housekeeping generated each cycle.
+  Named in an external engineering review as the standalone AI-attributable
+  delivery result.
+- Shipped an AI first-responder for engineering support, backed by a daily
+  job turning support traffic into a searchable knowledge base. Adopted by
+  two neighbouring departments without a mandate.
 - +10.05% paid customer conversion in 3 months via data-driven cross-sell
   trials; roughly 2,400 customers upgraded from trial to paid.
 
