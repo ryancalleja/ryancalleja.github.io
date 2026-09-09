@@ -1262,6 +1262,8 @@
   <a class="mob-cta" href="#" onclick="showPage('contact'); toggleMenu(); return false;">Work with me →</a>
 </div>
 
+<main>
+
 <!-- ════════════ HOME PAGE ════════════ -->
 <section id="home" class="active">
 
@@ -1271,7 +1273,7 @@
       <div class="hero-left">
         <p class="hero-eyebrow fade-up">Engineering Leadership Consultant · Malta (Remote)</p>
         <h1 class="hero-title fade-up-2">I fix the system <em>around</em> your engineering team.</h1>
-        <p class="hero-sub fade-up-3">14 years as a practising full-stack engineer. 5 in engineering leadership. I've worked across early-stage startups, high-growth scale-ups, and enterprise-scale corporate products — building partner platforms, transforming underperforming teams, and implementing AI tooling that ships real value. Available for contracts, consultancy engagements, and fractional leadership roles.</p>
+        <p class="hero-sub fade-up-3">14 years building software, 5 leading the people who build it. I come in when delivery has stalled, when a partner platform is buckling under its own success, or when a capable team still isn't shipping. I find what's actually wrong, fix the system around the team, and hand it back working. Contract, consultancy, or fractional leadership.</p>
         <div class="hero-actions fade-up-4">
           <a class="btn-primary" href="#" onclick="showPage('contact'); return false;">Let's talk →</a>
           <a class="btn-ghost" href="#" onclick="showPage('home'); scrollTo('case-studies'); return false;">See the proof</a>
@@ -1293,10 +1295,10 @@
             <p class="proof-co">Remote-first SaaS · Cross-sell engineering</p>
           </div>
           <div class="proof-card fade-up-4">
-            <span class="proof-tag tag-green">Growth & AI</span>
-            <div class="proof-metric">+10%</div>
-            <p class="proof-desc">Paid conversion lift in 3 months. AI-backed support triage reduced the highest-volume ticket category to under 20 per week.</p>
-            <p class="proof-co">High-growth SaaS · Growth & AI tooling</p>
+            <span class="proof-tag tag-green">AI-Assisted Delivery</span>
+            <div class="proof-metric">~80%</div>
+            <p class="proof-desc">Of story points delivered with AI assistance, up from ~5% six sprints earlier. A whole team's working habit, not one enthusiast's side project.</p>
+            <p class="proof-co">Series D SaaS · Partner Platform Engineering</p>
           </div>
         </div>
       </div>
@@ -1353,14 +1355,14 @@
         <div class="service-card">
           <div class="service-icon icon-green">📈</div>
           <h3 class="service-title">Growth Engineering Audit</h3>
-          <p class="service-body">I review your conversion funnel, web performance, and experiment strategy — from a CTO's technical perspective and a growth engineer's eye for leverage. Track record includes 10%+ paid conversion lifts and 46% web performance improvements on high-traffic platforms.</p>
+          <p class="service-body">I review your conversion funnel, web performance, and experiment strategy — from a CTO's technical perspective and a growth engineer's eye for where the gains actually are. Track record includes 10%+ paid conversion lifts and 46% web performance improvements on high-traffic platforms.</p>
           <p class="service-outcome">→ Prioritised roadmap, quick wins identified, strategic bets defined</p>
         </div>
         <div class="service-card">
           <div class="service-icon icon-purple">⚡</div>
           <h3 class="service-title">AI-Enabled Engineering Practices</h3>
-          <p class="service-body">Your team is hearing a lot about AI tooling. I help engineering teams implement it in ways that actually improve delivery — automated support triage, agentic workflows, LLM-backed backlog analysis — without the hallucinations, context bloat, or token-maxing that kills adoption. I've built these in production; I know what holds up.</p>
-          <p class="service-outcome">→ Faster delivery, reduced manual toil, AI adoption that actually lasts</p>
+          <p class="service-body">Your team is hearing a lot about AI tooling. I took one from ~5% to ~80% of story points delivered with AI assistance in six sprints — by removing the reasons engineers weren't using it, not by mandating that they should. Dedicated spikes inside the sprint so experiments never put the sprint goal at risk. Shared agent instructions instead of copy-pasted config. The engineer most sceptical about the whole thing shipped a multi-factor auth feature end to end with it.</p>
+          <p class="service-outcome">→ Measurable delivery gain, less manual toil, adoption that survives the novelty</p>
         </div>
       </div>
     </div>
@@ -1416,18 +1418,18 @@
         <div class="case-card-inner">
           <p class="section-label">B2B Partner Platform · Series D SaaS</p>
           <h3 class="case-card-title">Revenue-critical API. Enterprise partners. <em>42 sprints, zero delivery failures.</em></h3>
-          <p class="case-intro">As Engineering Manager for the partner-platform squad at a globally distributed B2B SaaS company, I led engineering for two of the division's largest revenue contributors: a public Partner API used by businesses across international markets, and a voucher/commission infrastructure serving enterprise-tier partners. Across 42 consecutive sprints, the team shipped continuously — rebuilding stability, eliminating support friction at source, and unlocking new commercial models including commission infrastructure and Merchant of Record billing for a strategic enterprise integration.</p>
+          <p class="case-intro">As Engineering Manager for the partner-platform squad at a globally distributed B2B SaaS company, I led engineering on two of the division's largest revenue streams: a public partner API used by businesses across international markets, and the voucher and commission infrastructure behind enterprise-tier accounts. Across 42 consecutive sprints the team shipped continuously — rebuilding query performance on the busiest tables, cutting support load at its source, absorbing a live fraud incident and turning it into shipped security features, and moving most of its delivery onto AI-assisted workflows.</p>
 
           <div class="case-metrics-grid">
             <div class="case-metric">
-              <div class="case-metric-num">94.4%</div>
-              <div class="case-metric-label">DB performance improvement</div>
-              <div class="case-metric-desc">Post-migration projection on core query performance. Delivered in 14 min vs 30 min planned window.</div>
+              <div class="case-metric-num">~90%</div>
+              <div class="case-metric-label">Query time cut on the busiest table</div>
+              <div class="case-metric-desc">Fixed a type mismatch that was defeating the index on the platform's highest-use table. Planned migration, 14 minutes of downtime against a 30-minute estimate, no data loss.</div>
             </div>
             <div class="case-metric">
-              <div class="case-metric-num">&lt;600ms</div>
-              <div class="case-metric-label">GET Packages response time</div>
-              <div class="case-metric-desc">Achieved on the highest-traffic Partner API endpoint after caching and query optimisation.</div>
+              <div class="case-metric-num">+26%</div>
+              <div class="case-metric-label">Legitimate partner traffic recovered</div>
+              <div class="case-metric-desc">Layered rate limiting blocked abusive callers at the application layer while restoring throughput for revenue-generating partners. Infrastructure cost fell with it.</div>
             </div>
             <div class="case-metric">
               <div class="case-metric-num">10–15h</div>
@@ -1450,7 +1452,7 @@
             <div class="case-win">
               <span class="case-win-tag">Support Reduction</span>
               <h4 class="case-win-title">Self-healing API layer — integration failures resolved at source</h4>
-              <p class="case-win-body">Designed and shipped an auto-correction layer that intercepts deprecated identifiers in inbound API calls and auto-matches to valid equivalents. Directly addressed 28% of support volume. Zero issues since launch.</p>
+              <p class="case-win-body">Designed and shipped an auto-correction layer that intercepts deprecated identifiers in inbound API calls and auto-matches to valid equivalents. That single category accounted for 28% of the division's support volume before the fix, and it has run without issue since launch.</p>
             </div>
             <div class="case-win">
               <span class="case-win-tag">New Revenue Model</span>
@@ -1458,19 +1460,29 @@
               <p class="case-win-body">Led architecture and delivery of a new revenue-sharing model: automatic commission payouts as platform credits. Shipped across database, internal tooling, partner UI, refund logic, and partner email — live within 6 sprints.</p>
             </div>
             <div class="case-win">
-              <span class="case-win-tag">Enterprise Integration</span>
-              <h4 class="case-win-title">Merchant of Record infrastructure — strategic enterprise unlock</h4>
-              <p class="case-win-body">Led discovery, planning, and delivery of a full sandbox environment plus MoR billing infrastructure — enabling the company to act as merchant on behalf of a major enterprise partner.</p>
+              <span class="case-win-tag">AI-Assisted Delivery</span>
+              <h4 class="case-win-title">From ~5% to ~80% of story points AI-assisted, in six sprints</h4>
+              <p class="case-win-body">Five story points to 84 across six sprints, and by the last one effectively everything the team delivered was AI-assisted. The mechanism mattered more than the tooling: dedicated AI spikes inside each sprint so experimenting never risked the sprint goal, shared agent instruction files rather than per-repo copy-paste, and an AI commitment agreed with the PM each sprint the same way housekeeping is. Sprint-review prep went from about an hour to roughly 30 seconds.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Security Response</span>
+              <h4 class="case-win-title">A live credential-theft incident, turned into shipped security features</h4>
+              <p class="case-win-body">A partner's API credentials were stolen and used to place thousands of fraudulent orders inside an hour. I ran the response, then made sure the same route closed behind us: credentials masked by default, a self-serve switch partners can hit to pause new orders without touching existing ones, self-serve IP allowlisting now part of the go-live checklist, and a full audit trail of security actions. Weeks, not quarters.</p>
+            </div>
+            <div class="case-win">
+              <span class="case-win-tag">Incident Ownership</span>
+              <h4 class="case-win-title">~400 partner accounts flipped to production by mistake — reversed, then made impossible</h4>
+              <p class="case-win-body">A bulk feature-flag change moved roughly 400 partner accounts out of sandbox and into production. I drove it end to end: root cause, reversal, a no-blame post-mortem, and coordination with 20+ account managers to verify every affected account. Then the guard rails — write permissions removed below a raised threshold, and sandbox state reworked into a dedicated setting with a who-and-when audit trail. It cannot be bulk-changed by accident now.</p>
             </div>
             <div class="case-win">
               <span class="case-win-tag">Developer Experience</span>
-              <h4 class="case-win-title">Public developer platform + multi-language SDKs</h4>
-              <p class="case-win-body">Replaced legacy internal docs with a structured, partner-facing developer hub. Shipped officially supported Node.js and Python SDKs — radically reducing partner time-to-first-call.</p>
+              <h4 class="case-win-title">Public developer platform, SDKs, and an integration path measured in days</h4>
+              <p class="case-win-body">Replaced legacy internal docs with a partner-facing developer hub and shipped supported Node.js and Python SDKs. The current work takes it further: LLM-driven integration and SDK generation, moving a partner from an engineering team spending weeks to one engineer going live in a day.</p>
             </div>
             <div class="case-win">
-              <span class="case-win-tag">Team Building</span>
-              <h4 class="case-win-title">New squad stood up — production-ready by sprint one</h4>
-              <p class="case-win-body">Restructured the squad with a new mission, composition, and cadence. Hit 2 of 3 sprint goals on the first sprint. By sprint 9: 62/62 story points delivered — a perfect sprint.</p>
+              <span class="case-win-tag">Built to Run Without Me</span>
+              <h4 class="case-win-title">Knowledge spread from one engineer to three; the team held through a 16-week absence</h4>
+              <p class="case-win-body">A single point of knowledge on the most revenue-critical surface is the kind of risk nobody books time to fix. Two more senior engineers were brought to full fluency on the partner API and took a major initiative between them. The same structure held when the department's director was away for 16 weeks of parental leave: same delivery, same organisation, nothing escalated.</p>
             </div>
           </div>
         </div>
@@ -1562,6 +1574,15 @@
 
         <div class="testimonial-card">
           <div class="tcard-quote-mark">"</div>
+          <p class="tcard-text">You've fully established yourself as the go-to person inside the team, to the point that my presence became fully optional: across my parental leave, the team held the same productivity, organisation and momentum before, during and after I was away.</p>
+          <div class="tcard-attr">
+            <strong>Director of Engineering</strong>
+            Travel-tech SaaS scale-up · Mid-year performance review
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="tcard-quote-mark">"</div>
           <p class="tcard-text">Ryan strikes that rare balance between being deeply technical and genuinely people-focused, which allowed him to earn respect both as a strategic leader and hands-on contributor. He understood that different people thrive under different approaches and tailored his leadership accordingly. Under his mentorship, I was able to grow significantly and eventually advance to a senior position.</p>
           <div class="tcard-attr">
             <strong>Senior Software Engineer</strong>
@@ -1588,15 +1609,15 @@
         </div>
         <div class="result-card blue">
           <p class="result-company">B2B SaaS · DB Migration</p>
-          <div class="result-big">94.4%</div>
-          <p class="result-what">Performance improvement on core queries post-migration</p>
-          <p class="result-context">Resolved a critical bottleneck via architecture decision record. Migration completed in 14 minutes vs a 30-minute estimate.</p>
+          <div class="result-big">~90%</div>
+          <p class="result-what">Query time cut on the platform's highest-use table</p>
+          <p class="result-context">A type mismatch was defeating the index. Fixed via an architecture decision record and a planned migration: 14 minutes of downtime against a 30-minute estimate, no data loss.</p>
         </div>
         <div class="result-card light">
           <p class="result-company">Remote-First SaaS · DORA</p>
           <div class="result-big">−63%</div>
           <p class="result-what">Cycle time reduction after operating model rebuild</p>
-          <p class="result-context">133 hours average → 49. Deployment frequency simultaneously increased by 151%. Elite DORA benchmark achieved and sustained.</p>
+          <p class="result-context">Average cycle time fell from 133 hours to 49 across the cross-sell squad, while deployment frequency rose 151% over the same review period — from 14.4 to 36.17 per month. Elite DORA benchmarks, held rather than spiked.</p>
         </div>
         <div class="result-card purple">
           <p class="result-company">B2B SaaS · Billing Automation</p>
@@ -1622,11 +1643,23 @@
           <p class="result-what">Performance score uplift on a high-traffic marketing site</p>
           <p class="result-context">SSR, lazy loading, and Core Web Vitals (LCP, CLS) optimisation on a NextJS marketing site driving inbound product expansion.</p>
         </div>
+        <div class="result-card light">
+          <p class="result-company">B2B SaaS · AI Enablement</p>
+          <div class="result-big">~80%</div>
+          <p class="result-what">Of story points delivered with AI assistance, up from ~5%</p>
+          <p class="result-context">Six sprints, adopted across the whole team rather than by one enthusiast. Sprint-review preparation fell from about an hour to roughly 30 seconds through workflow automation.</p>
+        </div>
+        <div class="result-card warm">
+          <p class="result-company">B2B SaaS · Partner API</p>
+          <div class="result-big">+26%</div>
+          <p class="result-what">Legitimate partner traffic recovered while blocking abuse</p>
+          <p class="result-context">Layered rate limiting at the edge and the application layer. Support requests against the API are now close to nonexistent, and infrastructure cost fell alongside.</p>
+        </div>
         <div class="result-card purple">
           <p class="result-company">High-Growth SaaS · M&amp;A Period</p>
           <div class="result-big">0</div>
           <p class="result-what">Engineer attrition during a complex 3-way merger</p>
-          <p class="result-context">Maintained team stability, growth journeys, and hiring continuity through an extended period of organisational uncertainty.</p>
+          <p class="result-context">Maintained team stability, growth conversations, and hiring continuity through an extended period of organisational uncertainty.</p>
         </div>
       </div>
     </div>
@@ -1660,7 +1693,7 @@
         <h2 class="section-title" style="margin-bottom:1.5rem;">Engineer first. <em>Leader by design.</em></h2>
         <p>I started writing code in 2009 — building real products from day one across iGaming, fintech, sports-betting platforms, and B2B SaaS. That's 14 years of production deployments, architectural decisions, and inherited codebases. I know what your engineers are dealing with because I've been there. When I sit in a sprint review, I understand what the team is actually saying.</p>
         <p>My leadership career started in 2020 and has taken me across the full spectrum: early-stage startups with no process, high-growth scale-ups managing 3-way M&amp;A, and corporate-scale engineering organisations with enterprise compliance requirements and global partner dependencies. I've built partner-facing B2B APIs serving businesses across international markets, shipped billing and commercial infrastructure, and rebuilt dysfunctional teams into squads that hold Elite DORA metrics without being managed to it. That breadth matters — the problems look different at each stage.</p>
-        <p>I've been building AI tooling into engineering workflows since before it became a talking point. Support triage agents, LLM-backed backlog analysers, automated categorisation systems — built in production, not in demos. I have a strong point of view on what AI adoption in engineering actually looks like beyond the hype: it starts with eliminating specific, measurable toil before it touches anything creative.</p>
+        <p>I've been building AI into engineering workflows since before it was a standing agenda item, and in production rather than in demos: a support agent that answers first and files what it learns into a searchable knowledge base, automated sprint metrics the team plans against, LLM-driven partner integration. On my current team that took AI-assisted work from ~5% to ~80% of delivered story points inside six sprints. My view on adoption is unfashionably boring — start by deleting specific, measurable toil, and let the creative uses arrive on their own.</p>
         <p>I'm Malta-based, fully remote-native (5+ years), and fluent in the rhythms of async distributed teams. In 2017–18 I took a deliberate career break to volunteer with children in under-resourced communities. That experience still shapes how I lead: with patience, directness, and a belief that people do their best work when the system around them makes space for it.</p>
 
         <div class="skills-chips">
@@ -1687,7 +1720,7 @@
 
   <!-- CTA BAND -->
   <div class="cta-band">
-    <h2>Your team has the talent.<br>Let's unlock <em>the delivery.</em></h2>
+    <h2>Your team has the talent.<br>Let's fix <em>the system around it.</em></h2>
     <p>Whether you need a diagnostic, a fractional EM, a partner platform overhaul, an AI tooling implementation, or a full team transformation — let's start with a conversation. No obligation.</p>
     <a class="btn-primary" href="#" onclick="showPage('contact'); return false;" style="font-size:1rem; padding: 1rem 2.5rem;">Book a free call →</a>
   </div>
@@ -1698,7 +1731,7 @@
 <section id="contact">
   <div class="contact-hero">
     <p class="section-label fade-up">Get in touch</p>
-    <h1 class="section-title fade-up-2" style="max-width:none;">Let's talk about <em>your team.</em></h1>
+    <h2 class="section-title fade-up-2" style="max-width:none;">Let's talk about <em>your team.</em></h2>
     <p class="section-intro fade-up-3">Tell me what's going on — I'll be honest about whether and how I can help. Initial conversation is always free, no obligation.</p>
   </div>
 
@@ -1808,6 +1841,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="footer-inner">
