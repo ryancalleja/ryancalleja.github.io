@@ -1,0 +1,3 @@
+# Private terms — real names that must never reach docs/index.html.
+# One per line. This file is git-ignored; never commit it.
+# Populate locally from EXPERIENCE.md and the brag-doc JSON.
