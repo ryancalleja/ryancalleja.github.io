@@ -157,9 +157,12 @@ def check_private_terms(raw_html, findings):
             "Create it locally (one term per line) and keep it git-ignored.",
         )
         return
-    lowered = raw_html.lower()
     for term in terms:
-        if term.lower() in lowered:
+        # Match whole words only. Substring matching produces false positives
+        # that train you to ignore this check — "Trail" inside "audit trail",
+        # "Han" inside "Hand Off" — and an alarm you ignore is worse than none.
+        pattern = rf"(?<!\w){re.escape(term)}(?!\w)"
+        if re.search(pattern, raw_html, re.IGNORECASE):
             findings.error(
                 "private-terms",
                 f"Private term {term!r} appears in the markup. It must be replaced "
