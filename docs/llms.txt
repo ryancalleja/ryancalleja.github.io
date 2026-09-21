@@ -58,6 +58,12 @@ engineering leadership.
 - Shipped an AI first-responder for engineering support, backed by a daily
   job turning support traffic into a searchable knowledge base. Adopted by
   two neighbouring departments without a mandate.
+- Made a design system machine-readable to AI agents: a component index and
+  a full props/tokens/usage reference generated on every build, so they never
+  go stale and design-to-code agents build from real components instead of
+  approximating them. Surfaced ~20 undocumented components that were at risk
+  of being rebuilt from scratch. Proposed in a working session, shipped the
+  next day.
 - +10.05% paid customer conversion in 3 months via data-driven cross-sell
   trials; roughly 2,400 customers upgraded from trial to paid.
 
