@@ -137,6 +137,27 @@ When asked to update this site:
 6. **Anonymise all company-specific terms** before they reach `index.html` (rule 6.1).
 7. **Never invent metrics** (Section 8). Pull from `EXPERIENCE.md` only.
 8. **Push back if asked to do something that violates the framework** — Ryan would rather be told "this contradicts the framework, can we discuss?" than receive a non-compliant edit.
+9. **Follow the merge authority rules in Section 10.1.** No agent publishes to the live site.
+
+### 10.1 Merge Authority — Ryan Only
+
+`main` is the live site. GitHub Pages serves `main`'s `/docs` at https://ryancalleja.com, so **anything merged to `main` is published to the public internet immediately**. Publishing is a human decision, and the human is Ryan.
+
+**Agents (Claude Code, Claude in chat, GitHub Actions, any bot or automation) must:**
+
+- **Never merge to `main`.** Not via the GitHub UI, not via `git merge` + push, not via auto-merge, not via a squash from a PR page. No exceptions, including "the change is trivial" or "CI is green".
+- **Never push directly to `main`.** All agent work happens on a feature branch.
+- **Never approve a pull request**, and never enable auto-merge on one.
+- **Never change the repository's branch protection, rulesets, Pages settings, or collaborator list.** Those are Ryan's controls; an agent that could weaken them could bypass this rule.
+- **Never merge to a feature branch on Ryan's behalf** when doing so would move work toward `main` without him seeing it.
+
+**Agents may:** create and push feature branches, open pull requests, and edit their own open PRs after review feedback.
+
+**Only Ryan merges.** A branch protection ruleset on `main` enforces this at the GitHub level (require a pull request, block force-pushes, block deletion), but the rule stands on its own even if the ruleset is ever removed or a token has permissions that would technically allow the merge. Technical ability is not permission.
+
+**Why this matters:** the site carries real reputational weight with real buyers, and the anonymisation rules in Section 6.1 mean a merge can leak a former employer's internal names or a named colleague's words into public view. That's not recoverable by a follow-up commit — it's indexed, cached, and scraped within minutes. A human reads the diff before the world does.
+
+If an agent believes a change genuinely needs to ship immediately, the correct action is to open the PR, say clearly in the conversation that it's ready and why it's urgent, and stop. Waiting for Ryan is the feature.
 
 ## 11. Files in This Project
 

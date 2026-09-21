@@ -1,0 +1,78 @@
+# Ryan Calleja
+
+Engineering leadership consultant based in Malta, working remotely across
+European and US time zones. 15 years as a practising full-stack engineer,
+6 in engineering leadership. Strongest current edge: making AI-assisted and
+agentic workflows the normal way a team delivers, rather than a pilot.
+
+## What he does
+
+Comes in when engineering delivery has stalled, when a partner platform or
+B2B API is buckling under its own growth, or when a technically capable team
+still isn't shipping predictably. Diagnoses the real cause — ownership,
+cadence, architecture, or team health — rebuilds the system around the team,
+and hands it back working.
+
+Also does hands-on AI enablement: taking teams from talking about AI tooling
+to measurably delivering with it, and automating the manager layer — sprint
+reporting and metrics, support triage, first-responder agents — so leaders
+stop paying people to assemble status.
+
+## Who it's for
+
+Founders and CEOs, CTOs and VPs of Engineering, People leaders, and
+engineering leaders at Seed to Series D companies — roughly 3 to 150
+engineers. Best fit where leadership wants to improve the team rather than
+outsource the problem.
+
+Not a fit for strategy-only engagements, or where the leadership team isn't
+bought in. Takes at most two engagements at a time.
+
+## Engagement shape
+
+Project-based, three to six months, defined scope and a defined exit.
+Three phases: Diagnose (weeks 1-2), Stabilise & Ship (weeks 3-12+),
+Hand Off (defined end). Available for contract, consultancy, and fractional
+engineering leadership.
+
+## Selected outcomes
+
+- Took AI-assisted delivery from ~5% to ~80% of story points across six
+  sprints on a partner-platform team at a Series D SaaS — whole-team
+  adoption, not one enthusiast. Sprint-review preparation fell from about
+  an hour to roughly 30 seconds through workflow automation.
+- Cut query time ~90% on the highest-use table of a B2B partner platform,
+  via a planned migration with 14 minutes of downtime against a 30-minute
+  estimate and no data loss.
+- Recovered +26% legitimate partner traffic while blocking abusive callers,
+  through layered rate limiting at the edge and application layer.
+- Reduced cycle time 63% (133 hours average to 49) and raised deployment
+  frequency 151% on a cross-sell squad at a remote-first product-analytics
+  SaaS, reaching Elite DORA benchmarks and holding them.
+- Zero engineer attrition through a three-way corporate merger.
+- Automated sprint-review preparation and scrum metrics: about an hour of
+  manual work down to roughly 30 seconds, with commitment-versus-carryover,
+  per-engineer load and roadmap-versus-housekeeping generated each cycle.
+  Named in an external engineering review as the standalone AI-attributable
+  delivery result.
+- Shipped an AI first-responder for engineering support, backed by a daily
+  job turning support traffic into a searchable knowledge base. Adopted by
+  two neighbouring departments without a mandate.
+- Made a design system machine-readable to AI agents: a component index and
+  a full props/tokens/usage reference generated on every build, so they never
+  go stale and design-to-code agents build from real components instead of
+  approximating them. Surfaced ~20 undocumented components that were at risk
+  of being rebuilt from scratch. Proposed in a working session, shipped the
+  next day.
+- +10.05% paid customer conversion in 3 months via data-driven cross-sell
+  trials; roughly 2,400 customers upgraded from trial to paid.
+
+All company references are deliberately anonymised to company type and stage.
+
+## Contact
+
+Email: callejaryan@gmail.com
+Phone / WhatsApp: +356 79 251 409
+LinkedIn: https://mt.linkedin.com/in/ryncalleja
+Website: https://ryancalleja.com
+Timezone: CET (Malta), flexible for EST/PST
